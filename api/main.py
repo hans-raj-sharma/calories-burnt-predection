@@ -60,8 +60,8 @@ def get_summary(user_id: int, period: str = "week"):
         """
     elif period == "month":
         query = """
-            SELECT DATE_FORMAT(log_date, '%%Y-%%m') AS period, SUM(calories_burnt) AS total_calories
-            FROM logs WHERE user_id = %s GROUP BY DATE_FORMAT(log_date, '%%Y-%%m')
+            SELECT DATE_FORMAT(log_date, '%Y-%m') AS period, SUM(calories_burnt) AS total_calories
+            FROM logs WHERE user_id = %s GROUP BY DATE_FORMAT(log_date, '%Y-%m')
         """
     elif period == "year":
         query = """
