@@ -1,4 +1,4 @@
-# Calories Burnt Prediction App
+# Calories Burnt Prediction
 
 A full-stack machine learning application that predicts calories burnt during cardio workouts using a trained regression model, and calculates calories for gym/strength workouts using exercise-science-based formulas — with all workouts logged to a database and summarized by week, month, and year.
 
