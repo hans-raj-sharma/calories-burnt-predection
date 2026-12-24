@@ -29,7 +29,7 @@ def get_db_connection():
     return mysql.connector.connect(
         host="localhost",
         user="root",
-        password="Hansraj@30",
+        password="*********",
         database="calories_app"
     )
 
